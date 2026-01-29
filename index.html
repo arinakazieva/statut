@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Издательство «Статут» - Книжный магазин</title>
+    <meta name="description" content="Издательство «Статут» - широкий выбор юридической литературы, быстрая доставка">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-level-1">
+                <div class="header-top-divider"></div>
+                <div class="header-top-content">
+                    <div class="header-top-left">
+                        <a href="#" class="top-link">
+                            <img src="images/icons/place.svg" alt="Местоположение" class="top-icon">
+                            <span>Москва</span>
+                        </a>
+                        <a href="#" class="top-link">
+                            <img src="images/icons/shipping.svg" alt="Доставка" class="top-icon">
+                            <span>Доставка и оплата</span>
+                        </a>
+                        <a href="#" class="top-link">
+                            <img src="images/icons/shopping.svg" alt="Магазин" class="top-icon">
+                            <span>Адрес и часы работы</span>
+                        </a>
+                    </div>
+                    <div class="header-top-right">
+                        <a href="#" class="top-link">
+                            <img src="images/icons/email.svg" alt="Email" class="top-icon">
+                            <span>market@estatut.ru</span>
+                        </a>
+                        <a href="#" class="top-link">
+                            <img src="images/icons/phone.svg" alt="Телефон" class="top-icon">
+                            <span>8 (968) 660-65-50</span>
+                            <img src="images/icons/info.svg" alt="Информация" class="info-icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="header-level-2">
+                <div class="logo">
+                    <img src="images/logo.png" alt="Издательство Статут">
+                </div>
+                <div class="header-search">
+                    <input type="text" placeholder="Автор, название, ISBN" class="search-input">
+                    <button class="search-btn">
+                        <img src="images/icons/lupa.svg" alt="Поиск" class="search-icon">
+                        <span>Искать</span>
+                    </button>
+                </div>
+                <div class="header-actions">
+                    <a href="#" class="action-item favorites">
+                        <img src="images/icons/bookmark.svg" alt="Закладки" class="action-icon">
+                        <span>Отложено</span>
+                    </a>
+                    <a href="#" class="action-item sign-in">
+                        <img src="images/icons/smile.svg" alt="Профиль" class="action-icon">
+                        <span>Войти</span>
+                    </a>
+                    <a href="#" class="action-item cart">
+                        <div class="cart-content">
+                            <img src="images/icons/korzina.svg" alt="Корзина" class="action-icon">
+                            <span>Корзина</span>
+                        </div>
+                        <div class="cart-badge">
+                            <span>10</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="header-level-3">
+                <nav class="header-nav">
+                    <a href="#" class="nav-link catalog-link">
+                        <img src="images/icons/katalog.svg" alt="Каталог" class="nav-icon">
+                        <span>Каталог</span>
+                    </a>
+                    <a href="#" class="nav-link">Авторы</a>
+                    <a href="#" class="nav-link">Новинки</a>
+                    <a href="#" class="nav-link discounts-link">
+                        <img src="images/icons/sale.svg" alt="Скидки" class="sales-icon">
+                        <span>Скидки</span>
+                    </a>
+                    <a href="#" class="nav-link">Партнёрам</a>
+                    <a href="#" class="nav-link">Мы</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="book-of-day">
+            <div class="container">
+                <div class="book-day-container">
+                    <div class="book-day-left">
+                        <div class="promo-banner">
+                            <div class="promo-banner-content">
+                                <div class="promo-text-large">2=3</div>
+                                <div class="promo-text-small">на все книги</div>
+                            </div>
+                            <button class="promo-arrow promo-arrow-left">
+                                <img src="images/icons/arrow-left.svg" alt="Назад">
+                            </button>
+                            <button class="promo-arrow promo-arrow-right">
+                                <img src="images/icons/arrow-right.svg" alt="Вперед">
+                            </button>
+                            <div class="promo-indicators">
+                                <span class="indicator"></span>
+                                <span class="indicator active"></span>
+                                <span class="indicator"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="small-blocks-container">
+                            <div class="small-block delivery-block">
+                                <div class="small-block-content">
+                                    <p>Бесплатно доставим ваш заказ при покупке от <span class="highlight">2000 р</span></p>
+                                </div>
+                                <div class="small-block-illustration">
+                                    <img src="images/icons/delivery.png" alt="Доставка">
+                                </div>
+                            </div>
+                            <div class="small-block discount-block">
+                                <div class="small-block-content">
+                                    <p>Скидка при регистрации до 15%</p>
+                                </div>
+                                <div class="small-block-illustration">
+                                    <img src="images/icons/sales.png" alt="Скидка">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-day-right">
+                        <div class="book-of-day-block">
+                            <div class="book-day-header">
+                                <h2 class="book-day-title">Книга дня</h2>
+                                <div class="book-day-timer">08:56:31</div>
+                            </div>
+                            <div class="book-day-content">
+                                <div class="book-day-cover">
+                                    <img src="images/oleg.png" alt="Обложка книги">
+                                </div>
+                                <div class="book-day-info">
+                                    <div class="book-day-category">Корпоративное право</div>
+                                    <div class="book-day-book-title">Инвестирование: способы, риски, субъекты : монография</div>
+                                    <div class="book-day-author">Майфат А.В.</div>
+                                    <div class="book-day-price">4 450 Р</div>
+                                    <div class="book-day-actions">
+                                        <button class="btn-add-to-cart-day">
+                                            <img src="images/icons/korzina.png" alt="В корзину">
+                                            <span>В корзину</span>
+                                        </button>
+                                        <button class="btn-bookmark-day">
+                                            <img src="images/icons/bookmark.svg" alt="Отложить">
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="new-arrivals">
+            <div class="container">
+                <div class="new-arrivals-header">
+                    <h2 class="new-arrivals-title">Новые поступления</h2>
+                    <div class="slider-arrows">
+                        <button class="slider-arrow slider-arrow-left">
+                            <img src="images/icons/arrow-left.svg" alt="Назад">
+                        </button>
+                        <div class="slider-divider"></div>
+                        <button class="slider-arrow slider-arrow-right">
+                            <img src="images/icons/arrow-right.svg" alt="Вперед">
+                        </button>
+                    </div>
+                </div>
+                <div class="new-arrivals-divider"></div>
+
+                <div class="books-slider">
+                    <div class="book-card-new">
+                        <div class="book-badges-new">
+                            <span class="badge-new bestseller-badge">Бестселлер</span>
+                            <span class="badge-new promo-badge">1+1=3</span>
+                        </div>
+                        <div class="book-image-new">
+                            <img src="images/book-covers/book1.png" alt="Книга">
+                        </div>
+                        <div class="book-info-new">
+                            <div class="book-category-new">Корпоративное право</div>
+                            <h3 class="book-title-new">Инвестирование: способы, риски, субъекты : монография</h3>
+                            <div class="book-author-new">Майфат А.В.</div>
+                            <div class="book-price-new">
+                                <span class="current-price-new">4 450 ₽</span>
+                            </div>
+                            <div class="book-rating-new">
+                                <div class="rating-badge">
+                                    <img src="images/icons/star.svg" alt="★" class="star-icon">
+                                    <span>4.9</span>
+                                </div>
+                                <div class="recommend-badge">
+                                    <img src="images/icons/like.svg" alt="👍" class="thumbs-icon">
+                                    <span>89% рекомендуют</span>
+                                </div>
+                            </div>
+                            <div class="book-actions-new">
+                                <button class="btn-cart-new">
+                                    <img src="images/icons/korzina.png" alt="В корзину" class="cart-icon">
+                                    <span>В корзину</span>
+                                </button>
+                                <button class="btn-bookmark-new">
+                                    <img src="images/icons/bookmark.svg" alt="Отложить" class="bookmark-icon">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card-new">
+                        <div class="book-badges-new">
+                            <span class="badge-new new-badge">Новинка</span>
+                        </div>
+                        <div class="book-image-new">
+                            <img src="images/book-covers/book2.png" alt="Книга">
+                        </div>
+                        <div class="book-info-new">
+                            <div class="book-category-new">Договорное право</div>
+                            <h3 class="book-title-new">Договор коммерческой концессии (франчайзинг). Граж...</h3>
+                            <div class="book-author-new">Багдасарян А.Ф.</div>
+                            <div class="book-price-new">
+                                <span class="current-price-new">372 ₽</span>
+                            </div>
+                            <div class="book-rating-new">
+                                <div class="rating-badge">
+                                    <img src="images/icons/star.svg" alt="★" class="star-icon">
+                                    <span>4.9</span>
+                                </div>
+                                <div class="recommend-badge">
+                                    <img src="images/icons/like.svg" alt="👍" class="thumbs-icon">
+                                    <span>89% рекомендуют</span>
+                                </div>
+                            </div>
+                            <div class="book-actions-new">
+                                <button class="btn-cart-new">
+                                    <img src="images/icons/korzina.png" alt="В корзину" class="cart-icon">
+                                    <span>В корзину</span>
+                                </button>
+                                <button class="btn-bookmark-new">
+                                    <img src="images/icons/bookmark.svg" alt="Отложить" class="bookmark-icon">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card-new">
+                        <div class="book-image-new">
+                            <img src="images/book-covers/book3.png" alt="Книга">
+                        </div>
+                        <div class="book-info-new">
+                            <div class="book-category-new">Конкурентное право</div>
+                            <h3 class="book-title-new">Договор коммерческой концессии (франчайзинг). Граж...</h3>
+                            <div class="book-author-new">Башлаков-Николаев И.В.</div>
+                            <div class="book-price-new">
+                                <span class="current-price-new discount-price">984 ₽</span>
+                                <span class="old-price-new">1 284 ₽</span>
+                                <span class="discount-text">Выгода 300 ₽</span>
+                            </div>
+                            <div class="book-rating-new">
+                                <div class="rating-badge">
+                                    <img src="images/icons/star.svg" alt="★" class="star-icon">
+                                    <span>4.9</span>
+                                </div>
+                                <div class="recommend-badge">
+                                    <img src="images/icons/like.svg" alt="👍" class="thumbs-icon">
+                                    <span>89% рекомендуют</span>
+                                </div>
+                            </div>
+                            <div class="book-actions-new">
+                                <button class="btn-cart-new">
+                                    <img src="images/icons/korzina.png" alt="В корзину" class="cart-icon">
+                                    <span>В корзину</span>
+                                </button>
+                                <button class="btn-bookmark-new">
+                                    <img src="images/icons/bookmark.svg" alt="Отложить" class="bookmark-icon">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card-new">
+                        <div class="book-badges-new">
+                            <span class="badge-new bestseller-badge">Бестселлер</span>
+                            <span class="badge-new promo-badge">1+1=3</span>
+                        </div>
+                        <div class="book-image-new">
+                            <img src="images/book-covers/book1.png" alt="Книга">
+                        </div>
+                        <div class="book-info-new">
+                            <div class="book-category-new">Корпоративное право</div>
+                            <h3 class="book-title-new">Инвестирование: способы, риски, субъекты: монография</h3>
+                            <div class="book-author-new">Майфат А.В.</div>
+                            <div class="book-price-new">
+                                <span class="current-price-new">450 ₽</span>
+                            </div>
+                            <div class="book-rating-new">
+                                <div class="rating-badge">
+                                    <img src="images/icons/star.svg" alt="★" class="star-icon">
+                                    <span>4.9</span>
+                                </div>
+                                <div class="recommend-badge">
+                                    <img src="images/icons/like.svg" alt="👍" class="thumbs-icon">
+                                    <span>89% рекомендуют</span>
+                                </div>
+                            </div>
+                            <div class="book-actions-new">
+                                <button class="btn-cart-new">
+                                    <img src="images/icons/korzina.png" alt="В корзину" class="cart-icon">
+                                    <span>В корзину</span>
+                                </button>
+                                <button class="btn-bookmark-new">
+                                    <img src="images/icons/bookmark.svg" alt="Отложить" class="bookmark-icon">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="new-arrivals-divider"></div>
+                <div class="show-all-books">
+                    <a href="#" class="show-all-link">Показать все книги раздела</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-subscription">
+            <div class="container">
+                <div class="newsletter-banner">
+                    <div class="newsletter-text">
+                        <span>Скидка <span class="discount-highlight">200 ₽</span> при подписке на рассылку Издательства</span>
+                    </div>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Введите ваш Email" class="newsletter-input">
+                        <button class="newsletter-btn">Подписаться</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="coming-soon">
+            <div class="container">
+                <div class="new-arrivals-header">
+                    <h2 class="new-arrivals-title">Готовятся к выходу</h2>
+                    <div class="slider-arrows">
+                        <button class="slider-arrow slider-arrow-left">
+                            <img src="images/icons/arrow-left.svg" alt="Назад">
+                        </button>
+                        <div class="slider-divider"></div>
+                        <button class="slider-arrow slider-arrow-right">
+                            <img src="images/icons/arrow-right.svg" alt="Вперед">
+                        </button>
+                    </div>
+                </div>
+                <div class="new-arrivals-divider"></div>
+
+                <div class="books-slider">
+                    <div class="book-card-new">
+                        <div class="book-badges-new">
+                            <span class="badge-new bestseller-badge">Бестселлер</span>
+                            <span class="badge-new promo-badge">1+1=3</span>
+                        </div>
+                        <div class="book-image-new">
+                            <img src="images/book-covers/book1.png" alt="Книга">
+                        </div>
+                        <div class="book-info-new">
+                            <div class="book-category-new">Корпоративное право</div>
+                            <h3 class="book-title-new">Инвестирование: способы, риски, субъекты : монография</h3>
+                            <div class="book-author-new">Майфат А.В.</div>
+                            <div class="book-price-new">
+                                <span class="current-price-new">4 450 ₽</span>
+                            </div>
+                            <div class="book-rating-new">
+                                <div class="rating-badge">
+                                    <img src="images/icons/star.svg" alt="★" class="star-icon">
+                                    <span>4.9</span>
+                                </div>
+                                <div class="recommend-badge">
+                                    <img src="images/icons/like.svg" alt="👍" class="thumbs-icon">
+                                    <span>89% рекомендуют</span>
+                                </div>
+                            </div>
+                            <div class="book-actions-new">
+                                <button class="btn-cart-new">
+                                    <img src="images/icons/korzina.png" alt="В корзину" class="cart-icon">
+                                    <span>В корзину</span>
+                                </button>
+                                <button class="btn-bookmark-new">
+                                    <img src="images/icons/bookmark.svg" alt="Отложить" class="bookmark-icon">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card-new">
+                        <div class="book-badges-new">
+                            <span class="badge-new new-badge">Новинка</span>
+                        </div>
+                        <div class="book-image-new">
+                            <img src="images/book-covers/book2.png" alt="Книга">
+                        </div>
+                        <div class="book-info-new">
+                            <div class="book-category-new">Договорное право</div>
+                            <h3 class="book-title-new">Договор коммерческой концессии (франчайзинг). Граж...</h3>
+                            <div class="book-author-new">Багдасарян А.Ф.</div>
+                            <div class="book-price-new">
+                                <span class="current-price-new">372 ₽</span>
+                            </div>
+                            <div class="book-rating-new">
+                                <div class="rating-badge">
+                                    <img src="images/icons/star.svg" alt="★" class="star-icon">
+                                    <span>4.9</span>
+                                </div>
+                                <div class="recommend-badge">
+                                    <img src="images/icons/like.svg" alt="👍" class="thumbs-icon">
+                                    <span>89% рекомендуют</span>
+                                </div>
+                            </div>
+                            <div class="book-actions-new">
+                                <button class="btn-cart-new">
+                                    <img src="images/icons/korzina.png" alt="В корзину" class="cart-icon">
+                                    <span>В корзину</span>
+                                </button>
+                                <button class="btn-bookmark-new">
+                                    <img src="images/icons/bookmark.svg" alt="Отложить" class="bookmark-icon">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card-new">
+                        <div class="book-image-new">
+                            <img src="images/book-covers/book3.png" alt="Книга">
+                        </div>
+                        <div class="book-info-new">
+                            <div class="book-category-new">Конкурентное право</div>
+                            <h3 class="book-title-new">Договор коммерческой концессии (франчайзинг). Граж...</h3>
+                            <div class="book-author-new">Башлаков-Николаев И.В.</div>
+                            <div class="book-price-new">
+                                <span class="current-price-new discount-price">984 ₽</span>
+                                <span class="old-price-new">1 284 ₽</span>
+                                <span class="discount-text">Выгода 300 ₽</span>
+                            </div>
+                            <div class="book-rating-new">
+                                <div class="rating-badge">
+                                    <img src="images/icons/star.svg" alt="★" class="star-icon">
+                                    <span>4.9</span>
+                                </div>
+                                <div class="recommend-badge">
+                                    <img src="images/icons/like.svg" alt="👍" class="thumbs-icon">
+                                    <span>89% рекомендуют</span>
+                                </div>
+                            </div>
+                            <div class="book-actions-new">
+                                <button class="btn-cart-new">
+                                    <img src="images/icons/korzina.png" alt="В корзину" class="cart-icon">
+                                    <span>В корзину</span>
+                                </button>
+                                <button class="btn-bookmark-new">
+                                    <img src="images/icons/bookmark.svg" alt="Отложить" class="bookmark-icon">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card-new">
+                        <div class="book-badges-new">
+                            <span class="badge-new bestseller-badge">Бестселлер</span>
+                            <span class="badge-new promo-badge">1+1=3</span>
+                        </div>
+                        <div class="book-image-new">
+                            <img src="images/book-covers/book1.png" alt="Книга">
+                        </div>
+                        <div class="book-info-new">
+                            <div class="book-category-new">Корпоративное право</div>
+                            <h3 class="book-title-new">Инвестирование: способы, риски, субъекты: монография</h3>
+                            <div class="book-author-new">Майфат А.В.</div>
+                            <div class="book-price-new">
+                                <span class="current-price-new">450 ₽</span>
+                            </div>
+                            <div class="book-rating-new">
+                                <div class="rating-badge">
+                                    <img src="images/icons/star.svg" alt="★" class="star-icon">
+                                    <span>4.9</span>
+                                </div>
+                                <div class="recommend-badge">
+                                    <img src="images/icons/like.svg" alt="👍" class="thumbs-icon">
+                                    <span>89% рекомендуют</span>
+                                </div>
+                            </div>
+                            <div class="book-actions-new">
+                                <button class="btn-cart-new">
+                                    <img src="images/icons/korzina.png" alt="В корзину" class="cart-icon">
+                                    <span>В корзину</span>
+                                </button>
+                                <button class="btn-bookmark-new">
+                                    <img src="images/icons/bookmark.svg" alt="Отложить" class="bookmark-icon">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="new-arrivals-divider"></div>
+                <div class="show-all-books">
+                    <a href="#" class="show-all-link">Показать все книги раздела</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="advantages">
+            <div class="container">
+                <div class="advantages-grid">
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <img src="images/illustrations/delivery-fast.png" alt="Доставка">
+                        </div>
+                        <div class="advantage-content">
+                            <h3 class="advantage-title">Быстрая доставка</h3>
+                            <p class="advantage-description">Доставим бесплатно от 2000 ₽ по всей России</p>
+                        </div>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <img src="images/illustrations/payment.png" alt="Оплата">
+                        </div>
+                        <div class="advantage-content">
+                            <h3 class="advantage-title">Безопасная оплата</h3>
+                            <p class="advantage-description">Плати безопасно и легко онлайн на нашем сайте.</p>
+                        </div>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <img src="images/illustrations/bonus.png" alt="Бонусы">
+                        </div>
+                        <div class="advantage-content">
+                            <h3 class="advantage-title">Бонусная программа</h3>
+                            <p class="advantage-description">Дополнительная скидка 15% при регистрации</p>
+                        </div>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <img src="images/illustrations/selection.png" alt="Выбор">
+                        </div>
+                        <div class="advantage-content">
+                            <h3 class="advantage-title">Большой выбор</h3>
+                            <p class="advantage-description">Ежегодно выходит в свет более 100 книг</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="news">
+            <div class="container">
+                <div class="news-header">
+                    <h2 class="news-title">Новости</h2>
+                    <div class="slider-arrows">
+                        <button class="slider-arrow slider-arrow-left">
+                            <img src="images/icons/arrow-left.svg" alt="Назад">
+                        </button>
+                        <div class="slider-divider"></div>
+                        <button class="slider-arrow slider-arrow-right">
+                            <img src="images/icons/arrow-right.svg" alt="Вперед">
+                        </button>
+                    </div>
+                </div>
+                <div class="news-divider"></div>
+                <div class="news-grid">
+                    <div class="news-card-new">
+                        <div class="news-image">
+                            <img src="images/news-covers/biblio.png" alt="Новость">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date-new">16 июня 2020</div>
+                            <h3 class="news-title-new">Бесплатный онлайн-семинар. Доктрина stare decisis: борьба за прецедент в рос...</h3>
+                            <p class="news-excerpt-new">18 июня в «Клубе цивилистов» пройдет бесплатный онлайн-семинар по проблематике судебного прецедента. Мероприятие приуроч...</p>
+                            <button class="news-read-btn">Читать</button>
+                        </div>
+                    </div>
+                    <div class="news-divider-vertical"></div>
+                    <div class="news-card-new">
+                        <div class="news-image">
+                            <img src="images/news-covers/zdanie.png" alt="Новость">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date-new">16 июня 2020</div>
+                            <h3 class="news-title-new">Бесплатный онлайн-семинар. Доктрина stare decisis: борьба за прецедент в рос...</h3>
+                            <p class="news-excerpt-new">18 июня в «Клубе цивилистов» пройдет бесплатный онлайн-семинар по проблематике судебного прецедента. Мероприятие приуроч...</p>
+                            <button class="news-read-btn">Читать</button>
+                        </div>
+                    </div>
+                    <div class="news-divider-vertical"></div>
+                    <div class="news-card-new">
+                        <div class="news-image">
+                            <img src="images/news-covers/femida.png" alt="Новость">
+                        </div>
+                        <div class="news-content">
+                            <div class="news-date-new">16 июня 2020</div>
+                            <h3 class="news-title-new">Бесплатный онлайн-семинар. Доктрина stare decisis: борьба за прецедент в рос...</h3>
+                            <p class="news-excerpt-new">18 июня в «Клубе цивилистов» пройдет бесплатный онлайн-семинар по проблематике судебного прецедента. Мероприятие приуроч...</p>
+                            <button class="news-read-btn">Читать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="Издательство Статут">
+                </div>
+                <div class="footer-subscribe">
+                    <input type="email" placeholder="Введите свой Email и получите скидку" class="footer-subscribe-input">
+                    <button class="footer-subscribe-btn">
+                        <img src="images/icons/send.svg" alt="Отправить" class="send-icon">
+                    </button>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link">
+                        <img src="images/icons/facebook.svg" alt="Facebook">
+                    </a>
+                    <a href="#" class="social-link">
+                        <img src="images/icons/instagram.svg" alt="Instagram">
+                    </a>
+                    <a href="#" class="social-link">
+                        <img src="images/icons/twitter.svg" alt="Twitter">
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Покупателям</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Наша почта</a></li>
+                        <li><a href="#">Оплата и доставка</a></li>
+                        <li><a href="#">Вопросы и ответы</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Издательство</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">О компании</a></li>
+                        <li><a href="#">Авторам</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Книги</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Все категории</a></li>
+                        <li><a href="#">Бестселлеры</a></li>
+                        <li><a href="#">Новинки</a></li>
+                        <li><a href="#">Скидки и акции</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Прайс-лист</h3>
+                    <div class="price-list-item">
+                        <img src="images/icons/file.svg" alt="Файл" class="file-icon">
+                        <div class="price-list-content">
+                            <a href="#" class="price-list-link">Скачать прайс-лист</a>
+                            <span class="price-list-size">PDF, 12 Mb</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Телефон и Email</h3>
+                    <div class="footer-contact">
+                        <a href="mailto:market@estatut.ru" class="contact-link">
+                            <img src="images/icons/email.svg" alt="Email" class="contact-icon">
+                            <span>market@estatut.ru</span>
+                        </a>
+                        <a href="tel:+79686606550" class="contact-link">
+                            <img src="images/icons/phone.svg" alt="Телефон" class="contact-icon">
+                            <span>8 (968) 660-65-50</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <div class="copyright">© 2020 Издательство «Статут»</div>
+                <div class="address">ул. Лобачевского, 92, корп. 2 119454, г. Москва</div>
+                <div class="footer-legal">
+                    <a href="#" class="legal-link">Политика конфиденциальности</a>
+                    <a href="#" class="legal-link">Договор оферты</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
